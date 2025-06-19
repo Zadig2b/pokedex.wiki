@@ -24,15 +24,16 @@ Ce service Angular centralise les appels HTTP vers l'API publique [PokéAPI](htt
 
 ```mermaid
 flowchart TD
-    A[PokemonService] --> B[getPokemons(limit)]
-    A --> C[getPokemonDetails(name)]
-    A --> D[getPokemonEntriesByType(type)]
-    A --> E[getAllTypes()]
+    PokemonService --> GetPokemons
+    PokemonService --> GetPokemonDetails
+    PokemonService --> GetPokemonByType
+    PokemonService --> GetAllTypes
 
-    B --> F[GET /pokemon?limit=]
-    C --> G[GET /pokemon/:name]
-    D --> H[GET /type/:type]
-    E --> I[GET /type]
+    GetPokemons --> GetPokemonsAPI[/GET /pokemon?limit=/]
+    GetPokemonDetails --> GetPokemonDetailsAPI[/GET /pokemon/:name/]
+    GetPokemonByType --> GetPokemonByTypeAPI[/GET /type/:type/]
+    GetAllTypes --> GetAllTypesAPI[/GET /type/]
+
 ```
 
 ---
