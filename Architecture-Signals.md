@@ -1,6 +1,6 @@
 ## 🔄 Gestion des signaux dans l’architecture Angular
 
-Ce diagramme Mermaid montre comment les **signals Angular** sont utilisés pour transmettre des informations depuis le composant parent `PokemonListPageComponent` vers ses composants enfants, tout en maintenant un comportement fluide et réactif.
+Ce diagramme Mermaid montre comment les **signals Angular** sont utilisés pour transmettre des informations depuis le composant parent (la page) vers ses composants enfants, tout en maintenant un comportement fluide et réactif.
 
 ```mermaid
 graph TD
